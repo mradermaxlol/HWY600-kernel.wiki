@@ -4,7 +4,7 @@ Firstly, you have to clone the repository:
 `cd ~/ && git clone https://github.com/mradermaxlol/HWY600-kernel.git  
 `This will initialize the repository in your home dir, so that it's at ~/HWY600-kernel  
 ### Configuring system
-**You need a 64-bit OS (x86_64 aka AMD64/EM64T)**
+**You need a 64-bit OS (x86_64 aka AMD64/EM64T)**  
 There are some additional packages needed. To install them, do:  
 * For Debian/Ubuntu/Linux Mint/Crunchbang etc.  
 `$ sudo apt-get install -y git-core gnupg flex bison gperf libsdl1.2-dev libesd0-dev libwxgtk2.8-dev squashfs-tools build-essential zip curl libncurses5-dev zlib1g-dev pngcrush schedtool g++-multilib lib32z1-dev lib32ncurses5-dev lib32readline-gplv2-dev libxml2-utils u-boot-tools libc6-dev x11proto-core-dev libx11-dev:i386 libreadline6-dev:i386 libgl1-mesa-glx:i386 libgl1-mesa-dev mingw32 tofrodos python-markdown xsltproc`
