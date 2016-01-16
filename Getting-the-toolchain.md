@@ -6,5 +6,5 @@ for example. Right now [this release](https://android-build.linaro.org/builds/~l
 Since [this commit](https://github.com/mradermaxlol/HWY600-kernel/commit/c6a4859dcc9566e40b50a5ecfab79ffbb8e72ab8) it's **needed** to specify and environment variable to avoid weird errors. Do it with  
 `$ export CROSS_COMPILE=~/Linaro/bin/arm-linux-androideabi-`  
 and  
-`$ export TOOLCHAIN_PREFIX=~/Linaro/bin/arm-linux-androideabi-`
+`$ export TOOLCHAIN_PREFIX=~/Linaro/bin/arm-linux-androideabi-`  
 Yup, a **-** simbol is needed. Now, you are ready to go! Don't forget to specify that variable every time you log into a shell in order to build ;)
